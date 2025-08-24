@@ -1,0 +1,120 @@
+/* FONDO FUTURISTA */
+body {
+    font-family: 'Press Start 2P', cursive;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-size: 400% 400%;
+    animation: gradientAnim 15s ease infinite;
+    color: #00ffea;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+    max-width: 500px;
+    margin: auto;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #00ffea, 0 0 40px #ff00ff, 0 0 60px #00ffff;
+    border: 2px solid #00ffea;
+}
+
+/* BANNER */
+.banner-img {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* TITULO */
+.title {
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+/* INPUT Y BOTONES */
+input {
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #00ffea;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff0055;
+    box-shadow: 0 0 10px #ff0055;
+}
+
+.button-add, .button-draw {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    background-color: #ff0055;
+    color: #fff;
+    border: 2px solid #00ffea;
+    border-radius: 5px;
+    transition: transform 0.1s, box-shadow 0.2s;
+}
+
+.button-add:hover, .button-draw:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 10px #00ffea, 0 0 20px #ff00ff;
+}
+
+/* LISTA DE AMIGOS */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.amigo-item {
+    background-color: #111;
+    color: #00ffea;
+    padding: 10px;
+    margin: 5px auto;
+    width: 220px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-shadow: 0 0 5px #00ffea;
+    animation: aparecer 0.5s ease-in;
+}
+
+/* ANIMACIÓN APARECER */
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(-10px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* RESULTADO */
+#resultado {
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    color: #ff00ff;
+    text-shadow: 0 0 10px #00ffea;
+}
+
+.resultado-anim {
+    animation: saltar 0.5s ease;
+}
+
+@keyframes saltar {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* ANIMACIÓN DE GRADIENTE DEL FONDO */
+@keyframes gradientAnim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
